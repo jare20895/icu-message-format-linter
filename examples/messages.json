@@ -1,0 +1,10 @@
+{
+  "greeting": "Hello, {name}!",
+  "cart.items": "{count, plural, one {You have # item} other {You have # items}}",
+  "cart.missing_other": "{count, plural, one {One item}}",
+  "status": "{state, select, open {Open} closed {Closed} other {Unknown}}",
+  "unclosed": "Hello {name",
+  "stray": "Done}",
+  "bad_type": "{total, currencyish, USD}",
+  "nested_ok": "{n, plural, one {{who} saw it} other {{who} saw them}}"
+}

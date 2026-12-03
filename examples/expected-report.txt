@@ -1,0 +1,5 @@
+cart.missing_other: error: plural has no "other" branch (at 0)
+unclosed: error: unclosed brace (at 6)
+stray: error: unmatched closing brace (at 4)
+bad_type: error: unknown argument type "currencyish" (at 0)
+4 problems
